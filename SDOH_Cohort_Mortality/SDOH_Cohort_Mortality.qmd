@@ -1,0 +1,41 @@
+---
+title: "Social Determinants of Mortality in the United States: A Nativity-Based Analysis among Millennials and Generation X"
+author: "Radhika Prasad and Muntasir Masum"
+date: today
+toc: true
+number-sections: true
+---
+
+## Overview
+Generation X (Gen X) and Millennial cohorts have experienced worsening health and rising mortality in the United States compared to older cohorts, yet how nativity and social determinants of health shape mortality risk within these cohorts remains unclear. We used data from the 1997–2018 National Health Interview Survey-Linked Mortality Files (NHIS-LMF), with a final analytic sample of 265,888 and 4,958 recorded deaths. Survey-weighted Cox proportional-hazards models were fit separately for Generation X and Millennials to assess nativity-based disparities within each cohort.
+
+# Descriptive Results
+
+![figure 1](death_nativity.png) 
+Figure 1. shows error bar plots of the proportion of deaths among Millennials and Gen X by nativity status (95% confidence level).
+
+
+# Inferential Results
+
+![figure 2](p1_Mill.png)  
+
+Figure 2. shows coefficient estimates of social determinants, health and behavioral risk factors within the Millennial Cohort.
+
+![figure 3](p2_genX.png)  
+
+Figure 3. shows coefficient estimates of social determinants, health and behavioral risk factors within the Gen X Cohort.
+
+ 
+![figure 4](fig4_Nativity_ForestPlot_HR_May17.png)
+ 
+ Figure 4. shows Adjusted hazard ratios (HRs) for all-cause mortality by nativity status for two generational cohorts, Generation X and Millennials, NHIS-LMF 1997 – 2018
+ 
+# Key Implications of Findings 
+
+ - Persistent racial and ethnic disparities in mortality risks, particularly among U.S.-born Gen X individuals. Non-Hispanic Black and Non-Hispanic American Indian or Alaska Native individuals exhibit higher mortality risks compared to other racial groups.
+ 
+ - There are pronounced gender disparities in mortality risks, with males showing significantly higher hazard ratios than females in both Millennial and Gen X cohorts.
+ 
+ - Poor health and smoking contribute to mortality risk among both Millennial and Gen X cohorts, while Marital dissolution and region emerge as distinct mortality risk factors among Gen X cohorts within nativity.
+ 
+ - Among Millennials, an initial immigrant health advantage is evident in the un-adjusted and education-adjusted models, but it is fully attenuated once the full covariate set is introduced, although not statistically significant.  Thus, immigrant longevity benefits appear cohort-specific, enduring for Gen X but not for Millennials, after accounting for social position and health behaviors.
